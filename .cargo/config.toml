@@ -1,0 +1,4 @@
+# Resolve the lockfile against the declared `rust-version` (cargo 1.84+), so
+# the committed Cargo.lock builds on the MSRV toolchain.
+[resolver]
+incompatible-rust-versions = "fallback"
